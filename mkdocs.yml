@@ -1,0 +1,42 @@
+site_name: Commodity Investing
+repo_url: https://github.com/tlorans/commodities
+site_url: https://tlorans.github.io/commodities/
+
+theme:
+  name: mkdocs
+  features:
+    - navigation.tabs
+    - navigation.instant
+    - content.code.copy
+  palette:
+    - scheme: default
+  icon:
+    repo: fontawesome/brands/github
+
+nav:
+  - Home: index.md
+  - Fundamentals: 01_fundamentals.md 
+
+markdown_extensions:
+  - admonition
+  - footnotes
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.snippets
+  - pymdownx.highlight
+
+extra_javascript:
+  - https://polyfill.io/v3/polyfill.min.js?features=es6
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+extra_css: []
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/tlorans/commodities
